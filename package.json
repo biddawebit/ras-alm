@@ -1,0 +1,14 @@
+{
+  "name": "pcivile-render",
+  "version": "1.0.0",
+  "description": "Chromium headless renderer for Protezione Civile PDF → XML",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.0.0"
+  }
+}
